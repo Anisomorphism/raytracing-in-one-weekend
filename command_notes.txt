@@ -1,0 +1,8 @@
+cmake -B build
+cmake --build build
+
+powershell:
+build\Debug\inOneWeekend.exe | set-content image.ppm -encoding String
+
+cmd:
+build\Debug\inOneWeekend.exe > image.ppm
